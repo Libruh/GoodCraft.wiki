@@ -12,6 +12,18 @@ This server abides by **ALL** of the same rules as the Discord server. In additi
 
 List list if rules is not exhaustive. In general, please be a good kid!
 
+## Simple Voice Chat
+
+Simple Voice Chat is a mod that adds voice chat to the game. It is used heavily on this server not only for chatting with other users, but also to be able to hear our custom music discs and horns.
+
+If you want to use Voice Chat on the server you'll need to install:
+- Fabric: https://fabricmc.net/use/installer/
+- The mod itself: https://modrepo.de/minecraft/voicechat/wiki/installation
+- If you're on **MacOS only**, you might need a third-party client like [Prism Launcher](https://prismlauncher.org/) to allow access to the microphone
+Here's a good [video guide](https://www.youtube.com/watch?v=eICeDt5zfnU)
+
+If you have any questions, please ask in the help thread on the #goodcraft channel
+
 ## Claims
 
 On our server, you can claim your land by placing down a _claim anchor_. There are many different types of claim anchor, each with a different radius. Please only use a claim that is appropriate for the scope of your build, if you are found to be hoarding land, your claim will likely be downgraded. 
