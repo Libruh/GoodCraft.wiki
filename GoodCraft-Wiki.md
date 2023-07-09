@@ -59,3 +59,20 @@ As a player, you are able to open a store to sell items to other players. To do 
 
 ![Player Shop Crafting Recipe](https://imgur.com/rdzfgtu.png)
 
+## Nicknames
+
+You can change the way your name appears in chat by giving yourself a nickname. To do this, type `/nick [desired nickname here]`
+
+To apply colors, you will need to surround your nickname in the appropriate tags, `<blue>like this!</blue>`
+
+The current list includes: `<yellow>, <dark_blue>, <dark_purple>, <gold>, <red>, <aqua>, <gray>, <light_purple>, <white>, <dark_gray>, <green>, <dark_green>, <blue>, <dark_aqua>, <dark_green>, <black>`
+
+There is also a universal `<color:[value]>` and `<c:[value]>` tags, in which you can replace `[value]` with vanilla color name or an rgb color starting with # (for example `<color:#AABBCC>`)
+
+To apply decorations, use the following tags:
+
+- `<strikethrough>/<st>` - Makes the text strikethrough,
+- `<underline>/<underlined>` - Underlines the text,
+- `<italic>/<i>` - Makes the text italic,
+- `<bold>/<b> `- Makes the text bold,
+
