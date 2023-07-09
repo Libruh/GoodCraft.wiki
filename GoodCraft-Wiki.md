@@ -20,7 +20,8 @@ If you want to use Voice Chat on the server you'll need to install:
 - Fabric: https://fabricmc.net/use/installer/
 - The mod itself: https://modrepo.de/minecraft/voicechat/wiki/installation
 - If you're on **MacOS only**, you might need a third-party client like [Prism Launcher](https://prismlauncher.org/) to allow access to the microphone
-Here's a good [video guide](https://www.youtube.com/watch?v=eICeDt5zfnU)
+
+Here's a good [video guide](https://www.youtube.com/watch?v=eICeDt5zfnU) on how to install the mod
 
 If you have any questions, please ask in the help thread on the #goodcraft channel
 
