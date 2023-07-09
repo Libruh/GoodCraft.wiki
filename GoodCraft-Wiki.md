@@ -10,7 +10,7 @@ This server abides by **ALL** of the same rules as the Discord server. In additi
 2. Actions taken to purposefully lag the server or take advantage of exploits, such as common duplication glitches, will result in a warning and/or instant ban.
 3. Any form of hate symbols/speech will result in an instant ban.
 
-List list if rules is not exhaustive. In general, please be a good kid!
+This list if rules is not exhaustive. In general, please be a good kid!
 
 ## Simple Voice Chat
 
