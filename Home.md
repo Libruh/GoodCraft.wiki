@@ -23,9 +23,9 @@ On our server, you can claim your land by placing down a _claim anchor_. There a
 * Emeradic: 100 block radius
 * Withered: 150 block radius
 
-You can find all the crafting recipes for these anchors on the [Claims Crafting Recipes](https://github.com/Libruh/GoodCraft/wiki/Claims) page.
-
 There are also many augments, which are items you can place adjacent to your claim to give your plot special effects. You can purchase these from Mimi's shop or craft them yourself. 
+
+Note that the _Heaven's Wings_ augment from the crafting page is disabled on this server
 
 * Ender Binding: Prevents Enddermen from teleporting
 * Villager Core: Prevents Zombies from damaging Villagers
@@ -37,6 +37,9 @@ There are also many augments, which are items you can place adjacent to your cla
 * Chaos Zone: Strength to all players inside region
 * PvP Arena: Allows changing PVP state in claim
 * Explosion Controller: Allows toggling explosion protection
+
+You can find all claim-related crafting recipes [here](https://github.com/Patbox/get-off-my-lawn-reserved/blob/1.19.4/recipes.md).
+
 
 ## Player Shops
 
