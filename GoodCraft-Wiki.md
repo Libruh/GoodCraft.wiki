@@ -9,6 +9,8 @@ This server abides by **ALL** of the same rules as the Discord server. In additi
 1. Griefing and/or stealing will result in an instant ban, even if the land is unclaimed.
 2. Actions taken to purposefully lag the server or take advantage of exploits, such as common duplication glitches, will result in a warning and/or instant ban.
 3. Any form of hate symbols/speech will result in an instant ban.
+4. As on the discord server, you must be 16 or older to play
+5. You MUST be a member of the discord server in order to play on the Minecraft server.
 
 This list if rules is not exhaustive. In general, please be a good kid!
 
